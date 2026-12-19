@@ -3,7 +3,7 @@ module maunium.net/go/mautrix-whatsapp
 go 1.19
 
 require (
-	github.com/chai2010/webp v1.1.1
+	github.com/chai2010/webp v1.1.2-0.20250406010349-76805d5a8860
 	github.com/gorilla/mux v1.8.0
 	github.com/gorilla/websocket v1.5.0
 	github.com/lib/pq v1.10.7
