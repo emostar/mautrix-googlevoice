@@ -14,7 +14,7 @@ require (
 	go.mau.fi/whatsmeow v0.0.0-20230316102651-f0c131192076
 	golang.org/x/image v0.6.0
 	golang.org/x/net v0.8.0
-	google.golang.org/protobuf v1.28.1
+	google.golang.org/protobuf v1.33.0
 	maunium.net/go/maulogger/v2 v2.4.1
 	maunium.net/go/mautrix v0.15.0
 )
