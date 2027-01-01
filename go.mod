@@ -1,6 +1,6 @@
 module maunium.net/go/mautrix-whatsapp
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/chai2010/webp v1.1.1
@@ -40,7 +40,7 @@ require (
 	go.mau.fi/zeroconfig v0.1.2 // indirect
 	golang.org/x/crypto v0.6.0 // indirect
 	golang.org/x/sys v0.6.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	maunium.net/go/mauflag v1.0.0 // indirect
